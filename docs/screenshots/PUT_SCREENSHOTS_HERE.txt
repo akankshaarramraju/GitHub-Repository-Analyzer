@@ -1,0 +1,2 @@
+Put the README screenshot PNG files in this folder.
+The expected file names are listed in the Screenshots section of README.md.

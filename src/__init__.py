@@ -1,0 +1,1 @@
+"""GitHub Repository Analyzer package."""
